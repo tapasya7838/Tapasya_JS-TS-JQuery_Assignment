@@ -1,4 +1,5 @@
 Project Overview - 
+
 Employee Directory: A searchable, interactive list of employees with detailed profiles accessible via modal popups.
 
 Features - 
