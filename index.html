@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Directory</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <section class="hero">
+        <h1>CG Infinity</h1>
+        <p>Empowering Digital Transformation with People-First Innovation</p>
+    </section>
+    <div class="container">
+        <section class="main">
+            <h2>About Us</h2>
+            <p>
+                At CG Infinity, we blend technology with human insight to create meaningful digital experiences.
+                Our team of passionate developers, designers, and strategists deliver cutting-edge solutions
+                that drive business growth and customer satisfaction.
+            </p>
+        </section>
+        <section class="main">
+            <h1>Employee Directory</h1>
+            <input type="text" id="searchBox" placeholder="Search employees..." />
+            <div id="employeeList"></div>
+            <div id="employeeDetailModal" class="modal">
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    <div id="employeeDetails"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2025 CG Infinity. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script type="module" src="main.js"></script>
+</body>
+
+</html>
